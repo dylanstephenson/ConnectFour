@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "FVeOR8Vo0YM=",
+  "success": true,
+  "projectFilePath": "/Users/dylanstephenson/Documents/byui/cse325/ConnectFour/ConnectFour/ConnectFour.csproj",
+  "expectedPackageFiles": [
+    "/Users/dylanstephenson/.nuget/packages/microsoft.aspnetcore.app.internal.assets/10.0.0-rc.2.25502.107/microsoft.aspnetcore.app.internal.assets.10.0.0-rc.2.25502.107.nupkg.sha512"
+  ],
+  "logs": []
+}
